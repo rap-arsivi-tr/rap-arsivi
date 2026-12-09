@@ -1,0 +1,13 @@
+RAP ARSIV - YAYINA ALMA (ucretsiz, ~10 dakika, bilgisayardan yap)
+
+1) https://github.com adresine gir (hesabin hazir).
+2) Sag ustte "+" > "New repository":
+   - Repository name: rap-arsivi
+   - Public sec
+   - "Create repository"
+3) Acilan sayfada "uploading an existing file" baglantisina tikla.
+4) Bu klasorun ICINDEKI her seyi (index.html, data, img, scripts, .github, .nojekyll) pencereye surukle birak.
+   Altta "Commit changes" tikla.
+5) Settings > Pages > "Source: Deploy from a branch" > Branch: main, klasor: / (root) > Save.
+6) 1-2 dakika sonra site yayinda olur: https://KULLANICI-ADIN.github.io/rap-arsivi/
+7) Actions sekmesi > "Gunluk guncelleme" > Run workflow ile robotu bir kez calistir. Sonra her gun kendisi calisir.
